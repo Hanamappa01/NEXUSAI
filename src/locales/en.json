@@ -1,0 +1,203 @@
+{
+    "navbar": {
+        "howItWorks": "How It Works",
+        "features": "Features",
+        "about": "About",
+        "signIn": "Sign In"
+    },
+    "hero": {
+        "badge": "AI-Powered Career Guidance",
+        "title1": "Launch Your",
+        "title2": "Dream Career",
+        "subtitle": "Discover your perfect career path with AI-powered insights, personalized recommendations, and expert guidance. Transform your professional journey today.",
+        "getStarted": "Get Started Free",
+        "learnMore": "Learn More",
+        "stats": {
+            "activeUsers": "Active Users",
+            "successRate": "Success Rate",
+            "careerPaths": "Career Paths"
+        }
+    },
+    "howItWorks": {
+        "badge": "SIMPLE PROCESS",
+        "title": "Your Journey to",
+        "titleHighlight": "Success",
+        "subtitle": "Get started in minutes and unlock your career potential with our streamlined process.",
+        "steps": {
+            "upload": {
+                "title": "Upload Resume",
+                "description": "Share your professional background and let our AI analyze your skills, experience, and potential."
+            },
+            "analyze": {
+                "title": "AI Analysis",
+                "description": "Our advanced algorithms process your data to identify strengths, gaps, and opportunities."
+            },
+            "discover": {
+                "title": "Discover Paths",
+                "description": "Receive personalized career recommendations tailored to your unique profile and goals."
+            },
+            "succeed": {
+                "title": "Achieve Goals",
+                "description": "Follow your customized roadmap with actionable steps to reach your dream career."
+            }
+        },
+        "cta": "Start Your Journey"
+    },
+    "features": {
+        "badge": "POWERFUL FEATURES",
+        "title": "Everything You Need to",
+        "titleHighlight": "Succeed",
+        "subtitle": "Comprehensive tools and insights to guide your career journey from start to finish.",
+        "items": {
+            "aiAnalysis": {
+                "title": "AI-Powered Analysis",
+                "description": "Advanced machine learning algorithms analyze your skills, experience, and market trends to provide accurate career recommendations."
+            },
+            "personalized": {
+                "title": "Personalized Roadmaps",
+                "description": "Get custom career paths designed specifically for you, with step-by-step guidance to achieve your professional goals."
+            },
+            "marketInsights": {
+                "title": "Market Insights",
+                "description": "Stay ahead with real-time data on job market trends, salary benchmarks, and in-demand skills in your field."
+            },
+            "skillGap": {
+                "title": "Skill Gap Analysis",
+                "description": "Identify areas for improvement and receive targeted recommendations for courses and certifications."
+            },
+            "mentorship": {
+                "title": "Expert Mentorship",
+                "description": "Connect with industry professionals who can guide you through your career transition and growth."
+            },
+            "jobMatching": {
+                "title": "Smart Job Matching",
+                "description": "Discover opportunities that align perfectly with your skills, experience, and career aspirations."
+            }
+        }
+    },
+    "targetAudience": {
+        "badge": "WHO WE SERVE",
+        "title": "Built for",
+        "titleHighlight": "Everyone",
+        "subtitle": "Whether you're just starting out or looking to make a change, our platform adapts to your unique needs.",
+        "audiences": {
+            "students": {
+                "title": "Students & Graduates",
+                "description": "Just starting your career journey? Get personalized guidance to choose the right path and land your first job.",
+                "benefits": {
+                    "exploration": "Career exploration",
+                    "assessment": "Skill assessment",
+                    "insights": "Job market insights"
+                }
+            },
+            "professionals": {
+                "title": "Working Professionals",
+                "description": "Looking to advance or pivot? Discover new opportunities aligned with your experience and aspirations.",
+                "benefits": {
+                    "transitions": "Career transitions",
+                    "upskilling": "Upskilling paths",
+                    "benchmarks": "Salary benchmarks"
+                }
+            },
+            "changers": {
+                "title": "Career Changers",
+                "description": "Ready for a fresh start? Navigate your career change with confidence using data-driven recommendations.",
+                "benefits": {
+                    "switching": "Industry switching",
+                    "skills": "Transferable skills",
+                    "guidance": "Retraining guidance"
+                }
+            },
+            "seekers": {
+                "title": "Job Seekers",
+                "description": "Actively searching? Optimize your profile and discover opportunities that match your unique strengths.",
+                "benefits": {
+                    "optimization": "Resume optimization",
+                    "matching": "Job matching",
+                    "prep": "Interview prep"
+                }
+            }
+        },
+        "exploreMore": "Explore more",
+        "stats": {
+            "studentsGuided": "Students Guided",
+            "professionalsHelped": "Professionals Helped",
+            "careerTransitions": "Career Transitions",
+            "jobsMatched": "Jobs Matched"
+        }
+    },
+    "footer": {
+        "cta": {
+            "title": "Ready to Launch Your",
+            "titleHighlight": "Career?",
+            "subtitle": "Join thousands of professionals who found their perfect path.",
+            "button": "Get Started Free"
+        },
+        "tagline": "Empowering professionals worldwide to discover and achieve their dream careers through AI-powered insights.",
+        "contact": {
+            "email": "shrinidhirao75@gmail.com",
+            "phone": "+91 9986608745",
+            "location": "KLE TECH UNIVERSITY, HUBLI"
+        },
+        "links": {
+            "product": {
+                "title": "Product",
+                "features": "Features",
+                "howItWorks": "How it Works",
+                "pricing": "Pricing",
+                "successStories": "Success Stories"
+            },
+            "company": {
+                "title": "Company",
+                "aboutUs": "About Us",
+                "careers": "Careers",
+                "blog": "Blog",
+                "pressKit": "Press Kit"
+            },
+            "resources": {
+                "title": "Resources",
+                "helpCenter": "Help Center",
+                "documentation": "Documentation",
+                "api": "API",
+                "community": "Community"
+            },
+            "legal": {
+                "title": "Legal",
+                "privacyPolicy": "Privacy Policy",
+                "termsOfService": "Terms of Service",
+                "cookiePolicy": "Cookie Policy",
+                "gdpr": "GDPR"
+            }
+        },
+        "copyright": "© 2025 NexusAI. All rights reserved.",
+        "language": {
+            "en": "English",
+            "es": "Español",
+            "fr": "Français"
+        }
+    },
+    "auth": {
+        "login": {
+            "title": "Welcome Back",
+            "subtitle": "Sign in to continue your career journey",
+            "email": "Email Address",
+            "password": "Password",
+            "rememberMe": "Remember me",
+            "forgotPassword": "Forgot password?",
+            "signIn": "Sign In",
+            "noAccount": "Don't have an account?",
+            "signUp": "Sign up"
+        },
+        "register": {
+            "title": "Create Account",
+            "subtitle": "Start your journey to your dream career",
+            "fullName": "Full Name",
+            "email": "Email Address",
+            "password": "Password",
+            "confirmPassword": "Confirm Password",
+            "createAccount": "Create Account",
+            "haveAccount": "Already have an account?",
+            "signIn": "Sign in"
+        }
+    }
+}

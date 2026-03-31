@@ -1,0 +1,203 @@
+{
+    "navbar": {
+        "howItWorks": "Comment Ça Marche",
+        "features": "Fonctionnalités",
+        "about": "À Propos",
+        "signIn": "Se Connecter"
+    },
+    "hero": {
+        "badge": "Orientation Professionnelle par IA",
+        "title1": "Lancez Votre",
+        "title2": "Carrière de Rêve",
+        "subtitle": "Découvrez votre parcours professionnel parfait avec des informations basées sur l'IA, des recommandations personnalisées et des conseils d'experts. Transformez votre parcours professionnel aujourd'hui.",
+        "getStarted": "Commencer Gratuitement",
+        "learnMore": "En Savoir Plus",
+        "stats": {
+            "activeUsers": "Utilisateurs Actifs",
+            "successRate": "Taux de Réussite",
+            "careerPaths": "Parcours Professionnels"
+        }
+    },
+    "howItWorks": {
+        "badge": "PROCESSUS SIMPLE",
+        "title": "Votre Chemin vers le",
+        "titleHighlight": "Succès",
+        "subtitle": "Commencez en quelques minutes et libérez votre potentiel professionnel avec notre processus simplifié.",
+        "steps": {
+            "upload": {
+                "title": "Télécharger CV",
+                "description": "Partagez votre parcours professionnel et laissez notre IA analyser vos compétences, votre expérience et votre potentiel."
+            },
+            "analyze": {
+                "title": "Analyse IA",
+                "description": "Nos algorithmes avancés traitent vos données pour identifier les forces, les lacunes et les opportunités."
+            },
+            "discover": {
+                "title": "Découvrir les Parcours",
+                "description": "Recevez des recommandations professionnelles personnalisées adaptées à votre profil et à vos objectifs uniques."
+            },
+            "succeed": {
+                "title": "Atteindre les Objectifs",
+                "description": "Suivez votre feuille de route personnalisée avec des étapes concrètes pour atteindre votre carrière de rêve."
+            }
+        },
+        "cta": "Commencez Votre Voyage"
+    },
+    "features": {
+        "badge": "FONCTIONNALITÉS PUISSANTES",
+        "title": "Tout ce dont Vous Avez Besoin pour",
+        "titleHighlight": "Réussir",
+        "subtitle": "Des outils et des informations complets pour guider votre parcours professionnel du début à la fin.",
+        "items": {
+            "aiAnalysis": {
+                "title": "Analyse Basée sur l'IA",
+                "description": "Des algorithmes d'apprentissage automatique avancés analysent vos compétences, votre expérience et les tendances du marché pour fournir des recommandations professionnelles précises."
+            },
+            "personalized": {
+                "title": "Feuilles de Route Personnalisées",
+                "description": "Obtenez des parcours professionnels personnalisés conçus spécifiquement pour vous, avec des conseils étape par étape pour atteindre vos objectifs professionnels."
+            },
+            "marketInsights": {
+                "title": "Aperçus du Marché",
+                "description": "Restez en avance avec des données en temps réel sur les tendances du marché du travail, les références salariales et les compétences demandées dans votre domaine."
+            },
+            "skillGap": {
+                "title": "Analyse des Lacunes de Compétences",
+                "description": "Identifiez les domaines à améliorer et recevez des recommandations ciblées pour les cours et les certifications."
+            },
+            "mentorship": {
+                "title": "Mentorat Expert",
+                "description": "Connectez-vous avec des professionnels de l'industrie qui peuvent vous guider à travers votre transition et votre croissance professionnelle."
+            },
+            "jobMatching": {
+                "title": "Correspondance Intelligente d'Emplois",
+                "description": "Découvrez des opportunités qui correspondent parfaitement à vos compétences, votre expérience et vos aspirations professionnelles."
+            }
+        }
+    },
+    "targetAudience": {
+        "badge": "QUI NOUS SERVONS",
+        "title": "Conçu pour",
+        "titleHighlight": "Tous",
+        "subtitle": "Que vous débutiez ou que vous cherchiez à faire un changement, notre plateforme s'adapte à vos besoins uniques.",
+        "audiences": {
+            "students": {
+                "title": "Étudiants et Diplômés",
+                "description": "Vous débutez votre parcours professionnel ? Obtenez des conseils personnalisés pour choisir le bon chemin et décrocher votre premier emploi.",
+                "benefits": {
+                    "exploration": "Exploration de carrière",
+                    "assessment": "Évaluation des compétences",
+                    "insights": "Aperçus du marché du travail"
+                }
+            },
+            "professionals": {
+                "title": "Professionnels en Activité",
+                "description": "Vous cherchez à progresser ou à pivoter ? Découvrez de nouvelles opportunités alignées sur votre expérience et vos aspirations.",
+                "benefits": {
+                    "transitions": "Transitions de carrière",
+                    "upskilling": "Parcours de montée en compétences",
+                    "benchmarks": "Références salariales"
+                }
+            },
+            "changers": {
+                "title": "Changeurs de Carrière",
+                "description": "Prêt pour un nouveau départ ? Naviguez votre changement de carrière en toute confiance grâce à des recommandations basées sur les données.",
+                "benefits": {
+                    "switching": "Changement d'industrie",
+                    "skills": "Compétences transférables",
+                    "guidance": "Conseils de reconversion"
+                }
+            },
+            "seekers": {
+                "title": "Chercheurs d'Emploi",
+                "description": "Vous cherchez activement ? Optimisez votre profil et découvrez des opportunités qui correspondent à vos forces uniques.",
+                "benefits": {
+                    "optimization": "Optimisation du CV",
+                    "matching": "Correspondance d'emplois",
+                    "prep": "Préparation aux entretiens"
+                }
+            }
+        },
+        "exploreMore": "Explorer plus",
+        "stats": {
+            "studentsGuided": "Étudiants Guidés",
+            "professionalsHelped": "Professionnels Aidés",
+            "careerTransitions": "Transitions de Carrière",
+            "jobsMatched": "Emplois Correspondants"
+        }
+    },
+    "footer": {
+        "cta": {
+            "title": "Prêt à Lancer Votre",
+            "titleHighlight": "Carrière ?",
+            "subtitle": "Rejoignez des milliers de professionnels qui ont trouvé leur chemin parfait.",
+            "button": "Commencer Gratuitement"
+        },
+        "tagline": "Autonomiser les professionnels du monde entier pour découvrir et réaliser leurs carrières de rêve grâce à des informations basées sur l'IA.",
+        "contact": {
+            "email": "shrinidhirao75@gmail.com",
+            "phone": "+91 9986608745",
+            "location": "UNIVERSITÉ TECHNOLOGIQUE KLE, HUBLI"
+        },
+        "links": {
+            "product": {
+                "title": "Produit",
+                "features": "Fonctionnalités",
+                "howItWorks": "Comment Ça Marche",
+                "pricing": "Tarification",
+                "successStories": "Histoires de Réussite"
+            },
+            "company": {
+                "title": "Entreprise",
+                "aboutUs": "À Propos de Nous",
+                "careers": "Carrières",
+                "blog": "Blog",
+                "pressKit": "Kit de Presse"
+            },
+            "resources": {
+                "title": "Ressources",
+                "helpCenter": "Centre d'Aide",
+                "documentation": "Documentation",
+                "api": "API",
+                "community": "Communauté"
+            },
+            "legal": {
+                "title": "Légal",
+                "privacyPolicy": "Politique de Confidentialité",
+                "termsOfService": "Conditions d'Utilisation",
+                "cookiePolicy": "Politique de Cookies",
+                "gdpr": "RGPD"
+            }
+        },
+        "copyright": "© 2025 NexusAI. Tous droits réservés.",
+        "language": {
+            "en": "English",
+            "es": "Español",
+            "fr": "Français"
+        }
+    },
+    "auth": {
+        "login": {
+            "title": "Bon Retour",
+            "subtitle": "Connectez-vous pour continuer votre parcours professionnel",
+            "email": "Adresse E-mail",
+            "password": "Mot de Passe",
+            "rememberMe": "Se souvenir de moi",
+            "forgotPassword": "Mot de passe oublié ?",
+            "signIn": "Se Connecter",
+            "noAccount": "Vous n'avez pas de compte ?",
+            "signUp": "S'inscrire"
+        },
+        "register": {
+            "title": "Créer un Compte",
+            "subtitle": "Commencez votre voyage vers votre carrière de rêve",
+            "fullName": "Nom Complet",
+            "email": "Adresse E-mail",
+            "password": "Mot de Passe",
+            "confirmPassword": "Confirmer le Mot de Passe",
+            "createAccount": "Créer un Compte",
+            "haveAccount": "Vous avez déjà un compte ?",
+            "signIn": "Se connecter"
+        }
+    }
+}

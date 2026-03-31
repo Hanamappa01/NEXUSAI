@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+bcrypt
+python-dotenv
+pdfminer.six
+serpapi
+scikit-learn
+numpy
+motor
+requests

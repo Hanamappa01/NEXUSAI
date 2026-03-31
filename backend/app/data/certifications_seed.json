@@ -1,0 +1,422 @@
+﻿[
+  {
+    "cert_id": "aws-cloud-practitioner",
+    "name": "AWS Certified Cloud Practitioner",
+    "provider": "AWS",
+    "level": "beginner",
+    "role_tags": ["Cloud Engineer", "Cloud Practitioner", "IT Support"],
+    "skills_covered": ["cloud fundamentals", "aws services", "security", "billing"],
+    "prerequisites": [],
+    "description": "Foundational AWS cloud knowledge and terminology.",
+    "exam_url": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "AWS Skill Builder",
+        "type": "Official",
+        "title": "Cloud Practitioner Essentials",
+        "url": "https://explore.skillbuilder.aws/learn/course/1349/aws-cloud-practitioner-essentials"
+      }
+    ]
+  },
+  {
+    "cert_id": "aws-solutions-architect-associate",
+    "name": "AWS Certified Solutions Architect - Associate",
+    "provider": "AWS",
+    "level": "intermediate",
+    "role_tags": ["Cloud Engineer", "Solutions Architect", "DevOps"],
+    "skills_covered": ["vpc", "iam", "networking", "storage", "ec2", "architecture"],
+    "prerequisites": ["aws services"],
+    "description": "Designing resilient and cost-optimized AWS architectures.",
+    "exam_url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "AWS Skill Builder",
+        "type": "Official",
+        "title": "Solutions Architect Learning Plan",
+        "url": "https://explore.skillbuilder.aws/learn/public/learning_plan/view/104/solutions-architect-learning-plan"
+      }
+    ]
+  },
+  {
+    "cert_id": "aws-data-analytics-specialty",
+    "name": "AWS Certified Data Analytics - Specialty",
+    "provider": "AWS",
+    "level": "advanced",
+    "role_tags": ["Data Engineer", "Data Analyst", "Analytics"],
+    "skills_covered": ["data lakes", "etl", "data pipelines", "analytics", "redshift", "athena"],
+    "prerequisites": ["aws services", "sql"],
+    "description": "Designing and optimizing data analytics solutions on AWS.",
+    "exam_url": "https://aws.amazon.com/certification/certified-data-analytics-specialty/",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "AWS Skill Builder",
+        "type": "Official",
+        "title": "Data Analytics Learning Plan",
+        "url": "https://explore.skillbuilder.aws/learn/public/learning_plan/view/57/data-analytics-learning-plan"
+      }
+    ]
+  },
+  {
+    "cert_id": "azure-fundamentals-az900",
+    "name": "Microsoft Certified: Azure Fundamentals (AZ-900)",
+    "provider": "Microsoft",
+    "level": "beginner",
+    "role_tags": ["Cloud Engineer", "IT Support", "Azure"],
+    "skills_covered": ["cloud fundamentals", "azure services", "security", "pricing"],
+    "prerequisites": [],
+    "description": "Entry-level certification covering core Azure concepts.",
+    "exam_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Microsoft Learn",
+        "type": "Official",
+        "title": "Azure Fundamentals Learning Path",
+        "url": "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals/"
+      }
+    ]
+  },
+  {
+    "cert_id": "azure-data-engineer-associate",
+    "name": "Microsoft Certified: Azure Data Engineer Associate",
+    "provider": "Microsoft",
+    "level": "intermediate",
+    "role_tags": ["Data Engineer", "Analytics"],
+    "skills_covered": ["data pipelines", "etl", "data storage", "azure synapse", "data factory"],
+    "prerequisites": ["sql"],
+    "description": "Build and manage data solutions on Azure.",
+    "exam_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-engineer/",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Microsoft Learn",
+        "type": "Official",
+        "title": "Azure Data Engineer Associate Learning Path",
+        "url": "https://learn.microsoft.com/en-us/training/courses/dp-203t00"
+      }
+    ]
+  },
+  {
+    "cert_id": "azure-ai-engineer-associate",
+    "name": "Microsoft Certified: Azure AI Engineer Associate",
+    "provider": "Microsoft",
+    "level": "intermediate",
+    "role_tags": ["AI Engineer", "Machine Learning", "Data Scientist"],
+    "skills_covered": ["ai services", "ml", "cognitive services", "azure"],
+    "prerequisites": ["python"],
+    "description": "Design and implement AI solutions on Azure.",
+    "exam_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Microsoft Learn",
+        "type": "Official",
+        "title": "Azure AI Engineer Associate",
+        "url": "https://learn.microsoft.com/en-us/training/paths/azure-ai-engineer/"
+      }
+    ]
+  },
+  {
+    "cert_id": "gcp-digital-leader",
+    "name": "Google Cloud Digital Leader",
+    "provider": "Google Cloud",
+    "level": "beginner",
+    "role_tags": ["Cloud Engineer", "Business Analyst", "IT Support"],
+    "skills_covered": ["cloud fundamentals", "google cloud", "security", "data"],
+    "prerequisites": [],
+    "description": "Fundamentals of Google Cloud services and business value.",
+    "exam_url": "https://cloud.google.com/learn/certification/cloud-digital-leader",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Google Cloud Skills Boost",
+        "type": "Official",
+        "title": "Cloud Digital Leader Learning Path",
+        "url": "https://www.cloudskillsboost.google/paths/9"
+      }
+    ]
+  },
+  {
+    "cert_id": "gcp-associate-cloud-engineer",
+    "name": "Google Associate Cloud Engineer",
+    "provider": "Google Cloud",
+    "level": "intermediate",
+    "role_tags": ["Cloud Engineer", "DevOps"],
+    "skills_covered": ["compute engine", "kubernetes", "iam", "networking", "storage"],
+    "prerequisites": ["linux", "cloud fundamentals"],
+    "description": "Deploy, monitor, and manage Google Cloud solutions.",
+    "exam_url": "https://cloud.google.com/learn/certification/cloud-engineer",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Google Cloud Skills Boost",
+        "type": "Official",
+        "title": "Associate Cloud Engineer Learning Path",
+        "url": "https://www.cloudskillsboost.google/paths/11"
+      }
+    ]
+  },
+  {
+    "cert_id": "gcp-professional-data-engineer",
+    "name": "Google Professional Data Engineer",
+    "provider": "Google Cloud",
+    "level": "advanced",
+    "role_tags": ["Data Engineer", "Data Analyst"],
+    "skills_covered": ["data pipelines", "bigquery", "etl", "data modeling", "ml"],
+    "prerequisites": ["sql", "python"],
+    "description": "Design and build data processing systems on GCP.",
+    "exam_url": "https://cloud.google.com/learn/certification/data-engineer",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Google Cloud Skills Boost",
+        "type": "Official",
+        "title": "Professional Data Engineer Learning Path",
+        "url": "https://www.cloudskillsboost.google/paths/16"
+      }
+    ]
+  },
+  {
+    "cert_id": "comptia-security-plus",
+    "name": "CompTIA Security+",
+    "provider": "CompTIA",
+    "level": "intermediate",
+    "role_tags": ["Security Analyst", "Cloud Engineer", "Network Engineer"],
+    "skills_covered": ["security", "networking", "risk", "compliance", "incident response"],
+    "prerequisites": ["networking"],
+    "description": "Core cybersecurity skills for IT roles.",
+    "exam_url": "https://www.comptia.org/certifications/security",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "CompTIA",
+        "type": "Official",
+        "title": "Security+ Exam Prep",
+        "url": "https://www.comptia.org/training/books/security-sy0-701-study-guide"
+      }
+    ]
+  },
+  {
+    "cert_id": "comptia-network-plus",
+    "name": "CompTIA Network+",
+    "provider": "CompTIA",
+    "level": "beginner",
+    "role_tags": ["Network Engineer", "IT Support"],
+    "skills_covered": ["networking", "troubleshooting", "tcp/ip", "security"],
+    "prerequisites": [],
+    "description": "Foundational networking and infrastructure knowledge.",
+    "exam_url": "https://www.comptia.org/certifications/network",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "CompTIA",
+        "type": "Official",
+        "title": "Network+ Training",
+        "url": "https://www.comptia.org/training"
+      }
+    ]
+  },
+  {
+    "cert_id": "google-data-analytics",
+    "name": "Google Data Analytics Professional Certificate",
+    "provider": "Google",
+    "level": "beginner",
+    "role_tags": ["Data Analyst", "Business Analyst"],
+    "skills_covered": ["data analysis", "spreadsheets", "sql", "data visualization"],
+    "prerequisites": [],
+    "description": "Introductory data analytics skills for entry roles.",
+    "exam_url": "https://grow.google/certificates/data-analytics/",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Coursera",
+        "type": "Official",
+        "title": "Google Data Analytics",
+        "url": "https://www.coursera.org/professional-certificates/google-data-analytics"
+      }
+    ]
+  },
+  {
+    "cert_id": "ibm-data-analyst",
+    "name": "IBM Data Analyst Professional Certificate",
+    "provider": "IBM",
+    "level": "beginner",
+    "role_tags": ["Data Analyst"],
+    "skills_covered": ["data analysis", "excel", "sql", "data visualization"],
+    "prerequisites": [],
+    "description": "Job-ready data analyst skills with IBM tooling.",
+    "exam_url": "https://www.coursera.org/professional-certificates/ibm-data-analyst",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Coursera",
+        "type": "Partner",
+        "title": "IBM Data Analyst",
+        "url": "https://www.coursera.org/professional-certificates/ibm-data-analyst"
+      }
+    ]
+  },
+  {
+    "cert_id": "microsoft-powerbi-data-analyst",
+    "name": "Microsoft Certified: Power BI Data Analyst Associate",
+    "provider": "Microsoft",
+    "level": "intermediate",
+    "role_tags": ["Data Analyst", "BI Developer"],
+    "skills_covered": ["power bi", "data visualization", "data modeling", "dax"],
+    "prerequisites": ["data analysis"],
+    "description": "Build impactful Power BI solutions.",
+    "exam_url": "https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Microsoft Learn",
+        "type": "Official",
+        "title": "Power BI Data Analyst",
+        "url": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/"
+      }
+    ]
+  },
+  {
+    "cert_id": "tableau-desktop-specialist",
+    "name": "Tableau Desktop Specialist",
+    "provider": "Tableau",
+    "level": "beginner",
+    "role_tags": ["Data Analyst", "BI Developer"],
+    "skills_covered": ["tableau", "data visualization", "dashboards"],
+    "prerequisites": [],
+    "description": "Validate foundational Tableau skills.",
+    "exam_url": "https://www.tableau.com/learn/certification/tableau-desktop-specialist",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Tableau",
+        "type": "Official",
+        "title": "Tableau Training",
+        "url": "https://www.tableau.com/learn/training"
+      }
+    ]
+  },
+  {
+    "cert_id": "meta-front-end",
+    "name": "Meta Front-End Developer Professional Certificate",
+    "provider": "Meta",
+    "level": "beginner",
+    "role_tags": ["Web Developer", "Front End Developer"],
+    "skills_covered": ["html", "css", "javascript", "react"],
+    "prerequisites": [],
+    "description": "Front-end fundamentals with React focus.",
+    "exam_url": "https://www.coursera.org/professional-certificates/meta-front-end-developer",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Coursera",
+        "type": "Partner",
+        "title": "Meta Front-End Developer",
+        "url": "https://www.coursera.org/professional-certificates/meta-front-end-developer"
+      }
+    ]
+  },
+  {
+    "cert_id": "meta-back-end",
+    "name": "Meta Back-End Developer Professional Certificate",
+    "provider": "Meta",
+    "level": "beginner",
+    "role_tags": ["Web Developer", "Back End Developer"],
+    "skills_covered": ["python", "apis", "databases", "django"],
+    "prerequisites": [],
+    "description": "Backend development skills with Python and databases.",
+    "exam_url": "https://www.coursera.org/professional-certificates/meta-back-end-developer",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Coursera",
+        "type": "Partner",
+        "title": "Meta Back-End Developer",
+        "url": "https://www.coursera.org/professional-certificates/meta-back-end-developer"
+      }
+    ]
+  },
+  {
+    "cert_id": "oracle-java-associate",
+    "name": "Oracle Certified Associate, Java SE",
+    "provider": "Oracle",
+    "level": "intermediate",
+    "role_tags": ["Software Engineer", "Backend Developer"],
+    "skills_covered": ["java", "oop", "data structures"],
+    "prerequisites": ["programming"],
+    "description": "Validate Java SE programming skills.",
+    "exam_url": "https://education.oracle.com/java-se-11-programmer-i/pexam_1Z0-815",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Oracle University",
+        "type": "Official",
+        "title": "Java SE 11 Developer",
+        "url": "https://education.oracle.com/java-se-11-programmer-i/pexam_1Z0-815"
+      }
+    ]
+  },
+  {
+    "cert_id": "pmi-capm",
+    "name": "Certified Associate in Project Management (CAPM)",
+    "provider": "PMI",
+    "level": "beginner",
+    "role_tags": ["Project Manager", "Business Analyst"],
+    "skills_covered": ["project management", "agile", "planning"],
+    "prerequisites": [],
+    "description": "Entry-level project management certification.",
+    "exam_url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "PMI",
+        "type": "Official",
+        "title": "CAPM Exam Prep",
+        "url": "https://www.pmi.org/learning/training-development/courses"
+      }
+    ]
+  },
+  {
+    "cert_id": "scrum-master",
+    "name": "Certified ScrumMaster (CSM)",
+    "provider": "Scrum Alliance",
+    "level": "beginner",
+    "role_tags": ["Project Manager", "Scrum Master"],
+    "skills_covered": ["scrum", "agile", "facilitation"],
+    "prerequisites": [],
+    "description": "Foundational Scrum knowledge for agile teams.",
+    "exam_url": "https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Scrum Alliance",
+        "type": "Official",
+        "title": "CSM Training",
+        "url": "https://www.scrumalliance.org/courses-events/search"
+      }
+    ]
+  },
+  {
+    "cert_id": "cisco-ccna",
+    "name": "Cisco Certified Network Associate (CCNA)",
+    "provider": "Cisco",
+    "level": "intermediate",
+    "role_tags": ["Network Engineer", "Security Analyst"],
+    "skills_covered": ["networking", "routing", "switching", "security"],
+    "prerequisites": ["networking"],
+    "description": "Networking fundamentals with Cisco technologies.",
+    "exam_url": "https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/associate/ccna.html",
+    "badge_image_url": "",
+    "courses": [
+      {
+        "platform": "Cisco",
+        "type": "Official",
+        "title": "CCNA Training",
+        "url": "https://www.cisco.com/c/en/us/training-events/training-certifications/training/training-services.html"
+      }
+    ]
+  }
+]
